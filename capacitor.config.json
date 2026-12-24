@@ -1,5 +1,9 @@
 {
-  "appId": "com.dipesh.workoutcoach",
-  "appName": "Workout Coach",
-  "webDir": "www"
+  "name": "aarti-gymnasium",
+  "version": "1.0.0",
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/cli": "latest",
+    "@capacitor/core": "latest"
+  }
 }
